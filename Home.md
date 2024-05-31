@@ -10,7 +10,7 @@ O conteúdo das Sprints foi separado em pastas, cada pasta representando uma Spr
 - [Sprint 2](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-2)
 
 # 🤝 Agradecimentos
-Gostaria de agradecer a todos os colegas e mentores pela ajuda e orientação dadas ao longo da Sprint. Em especial, gostaria de deixar registrado agradecimentos à Eduarda Lazzaretti da Silva, Ricardo Enio Neckel, Enzo Rossi, Davi Santos Santana, Jorge Soares de Carvalho e tantos outros colegas que me ajudaram e me ajudam nessa caminhada.
+Gostaria de agradecer a todos os colegas e mentores pela ajuda e orientação recebidas ao longo da Sprint. Em especial, gostaria de deixar registrado meu agradecimento a Eduarda Lazzaretti da Silva, Ricardo Enio Neckel, Enzo Rossi, Davi Santos Santana, Jorge Soares de Carvalho e a tantos outros colegas que me ajudaram e continuam ajudando nesta caminhada.
 
 # 🔁 Feedback
 Todo feedback é muito bem vindo! Por favor, sinta-se livre para enviar sugestões para melhorar a organização, recursos e informações aqui disponíveis.
