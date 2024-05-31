@@ -1,4 +1,4 @@
-# Programa de Bolsas | AWS for Software Quality & Test Automation
+# 👜 Programa de Bolsas | AWS for Software Quality & Test Automation
 Bem-vindo a wiki do repositório Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation!
 Este repositório documenta o estudo e o desenvolvimento de todas as atividades realizadas durante as Sprints da trilha de QA do Programa de Bolsas da Compass.UOL. Os documentos presentes nesse repositório foram elaborados ao longo dos dias de cada Sprint e só foram possíveis graças à ajuda e orientação de colegas e mentores.
 
