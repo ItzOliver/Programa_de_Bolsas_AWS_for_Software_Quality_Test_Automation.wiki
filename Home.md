@@ -7,4 +7,4 @@ O conteúdo das Sprints foi separado em pastas, cada pasta representando uma Spr
 
 # 📖 Índice de Sprints
 - [Sprint 1](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-1)
-- [Sprint 2]()
+- [Sprint 2](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-2)
