@@ -27,5 +27,5 @@ O Conteúdo dessa Sprint foi separado em pastas, cada pasta representando um dia
 - [Dia 6](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint2/Sprint2/Dia%206)
 - [Dia 7](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint2/Sprint2/Dia%207)
 - [Dia 8](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint2/Sprint2/Dia%208)
-- [Dia 9]()
-- [Dia 10]()
+- [Dia 9](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint2/Sprint2/Dia%209%20e%2010/Challenge)
+- [Dia 10](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint2/Sprint2/Dia%209%20e%2010/Challenge)
