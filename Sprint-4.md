@@ -5,7 +5,10 @@ Aqui está documentado e indexado o estudo e o desenvolvimento de todas as ativi
 O Conteúdo dessa Sprint foi separado em pastas, cada pasta representando um dia diferente e, dentro de cada pasta, os assuntos foram separados em diferentes arquivos. Desse modo, foi desenvolvido um documento diferente para documentar cada tópico de estudo e cada realização das atividades e exercícios propostos.
 
 # 📕 Nessa Sprint foi estudado
-- 
+- Testes Exploratórios
+- Linguagem de programação Javascript.
+​​​​​​​- TDD - Test Driven Development ou Desenvolvimento Guiado por Testes
+- Bibliotecas como Mocha e Chai.
 
 # 📖 Índice
 - [Dia 1]()
