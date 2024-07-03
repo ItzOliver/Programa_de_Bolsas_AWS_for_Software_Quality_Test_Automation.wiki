@@ -8,7 +8,7 @@ O Conteúdo dessa Sprint foi separado em pastas, cada pasta representando um dia
 - [Testes Exploratórios](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%201)
 - [Linguagem de programação Javascript]()
 - [Test Driven Development ou Desenvolvimento Guiado por Testes]()
-- [Bibliotecas como Mocha e Chai]()
+- [Bibliotecas como Mocha e Chai](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%204%20e%205/mocha-chai)
 
 # 📖 Índice
 - [Dia 1](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%201)
