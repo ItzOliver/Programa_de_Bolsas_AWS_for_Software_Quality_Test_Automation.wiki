@@ -7,7 +7,7 @@ O Conteúdo dessa Sprint foi separado em pastas, cada pasta representando um dia
 # 📕 Nessa Sprint foi estudado
 - [Testes Exploratórios]()
 - [Linguagem de programação Javascript]()
-​​​​- [Test Driven Development ou Desenvolvimento Guiado por Testes]()
+- [Test Driven Development ou Desenvolvimento Guiado por Testes]()
 - [Bibliotecas como Mocha e Chai]()
 
 # 📖 Índice
