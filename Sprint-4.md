@@ -5,13 +5,13 @@ Aqui está documentado e indexado o estudo e o desenvolvimento de todas as ativi
 O Conteúdo dessa Sprint foi separado em pastas, cada pasta representando um dia diferente e, dentro de cada pasta, os assuntos foram separados em diferentes arquivos. Desse modo, foi desenvolvido um documento diferente para documentar cada tópico de estudo e cada realização das atividades e exercícios propostos.
 
 # 📕 Nessa Sprint foi estudado
-- [Testes Exploratórios]()
+- [Testes Exploratórios](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%201)
 - [Linguagem de programação Javascript]()
 - [Test Driven Development ou Desenvolvimento Guiado por Testes]()
 - [Bibliotecas como Mocha e Chai]()
 
 # 📖 Índice
-- [Dia 1]()
+- [Dia 1](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%201)
 - [Dia 2]()
 - [Dia 3]()
 - [Dia 4]()
