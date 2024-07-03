@@ -1,4 +1,4 @@
-# 🏃‍♂️ Sprint 3
+# 🏃‍♂️ Sprint 4
 Aqui está documentado e indexado o estudo e o desenvolvimento de todas as atividades realizadas durante a Sprint 4 da trilha de QA do Programa de Bolsas da Compass.UOL. Para retornar para a Home basta clicar [aqui](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki).
 
 # 📚 Organização
