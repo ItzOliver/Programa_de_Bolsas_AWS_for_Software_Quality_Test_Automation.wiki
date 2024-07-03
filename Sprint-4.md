@@ -12,8 +12,8 @@ O Conteúdo dessa Sprint foi separado em pastas, cada pasta representando um dia
 
 # 📖 Índice
 - [Dia 1](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%201)
-- [Dia 2]()
-- [Dia 3]()
+- [Dia 2](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%202)
+- [Dia 3](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint4/Sprint4/Dia%203)
 - [Dia 4]()
 - [Dia 5]()
 - [Dia 6]()
