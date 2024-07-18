@@ -9,10 +9,11 @@ O conteúdo das Sprints foi separado em pastas, cada pasta representando uma Spr
 - [Sprint 1](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-1)
 - [Sprint 2](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-2)
 - [Sprint 3](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-3)
-- [Sprint 4]()
+- [Sprint 4](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-4)
+- [Sprint 5](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint5)
 
 # 🤝 Agradecimentos
-Gostaria de agradecer a todos os colegas e mentores pela ajuda e orientação recebidas ao longo da Sprint. Em especial, gostaria de deixar registrado meu agradecimento a Eduarda Lazzaretti da Silva, Ricardo Enio Neckel, Enzo Rossi, Davi Santos Santana, Jorge Soares de Carvalho, Gabriel Just e a tantos outros colegas que me ajudaram e continuam ajudando nesta caminhada.
+Gostaria de agradecer a todos os colegas e mentores pela ajuda e orientação recebidas ao longo da Sprint. Em especial, gostaria de deixar registrado meu agradecimento a Eduarda Lazzaretti da Silva, Ricardo Enio Neckel, Enzo Rossi, Davi Santos Santana, Jorge Soares de Carvalho, Gabriel Just, Gabriel Knust e a tantos outros colegas que me ajudaram e continuam ajudando nesta caminhada.
 
 # 🔁 Feedback
 Todo feedback é muito bem vindo! Por favor, sinta-se livre para enviar sugestões para melhorar a organização, recursos e informações aqui disponíveis.
