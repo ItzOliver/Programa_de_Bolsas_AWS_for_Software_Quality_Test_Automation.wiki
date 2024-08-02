@@ -10,7 +10,7 @@ O conteúdo das Sprints foi separado em pastas, cada pasta representando uma Spr
 - [Sprint 2](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-2)
 - [Sprint 3](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-3)
 - [Sprint 4](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-4)
-- [Sprint 5](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/tree/pb_sprint5)
+- [Sprint 5](https://github.com/ItzOliver/Programa_de_Bolsas_AWS_for_Software_Quality_Test_Automation/wiki/Sprint-5)
 - [Sprint 6]()
 
 # 🤝 Agradecimentos
